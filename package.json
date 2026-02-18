@@ -30,7 +30,7 @@
     "@tiptap/pm": "^2.11.7",
     "@tiptap/starter-kit": "^2.11.7",
     "@tiptap/vue-3": "^2.11.7",
-    "axios": "^1.9.0",
+    "axios": "^1.13.5",
     "clipboard-polyfill": "^4.1.1",
     "concurrently": "^9.1.2",
     "date-fns": "^4.1.0",
